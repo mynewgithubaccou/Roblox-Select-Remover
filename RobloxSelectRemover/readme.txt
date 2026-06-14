@@ -1,0 +1,5 @@
+Hello! You've found my Roblox Select Remover. In order for this program to work, you need to visit chrome://extensions, toggle developer mode on (top right corner on the extension page), click Load unpacked, then go to where you downloaded the RobloxSelectRemover folder, and click it, then click Select Folder. Ensure the extension is enabled, and it should work. You may contact me via GitHub if you have any issues.
+
+This extension aims to remove the "SELECT" badge that was recently added to all https://www.roblox.com*/ sites. I will value your feedback, as this is the first extension I have made. Thank you for installing Roblox Select Remover.
+
+Disclaimer: This will only work if your ROBLOX account is in the 9-12 or 13-15 age group, I have not made one for Roblox Kids, as that would be harder as it would also have to remove the proprietary blue background. 
